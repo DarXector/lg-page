@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1798112800|40389012';
+const CACHE_VERSION = '1798123501|44242828';
 /** @type {string} */
 const CACHE_PREFIX = 'Школица-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
@@ -14,10 +14,10 @@ const OFFLINE_URL = 'index.offline.html';
 const ENSURE_CROSSORIGIN_ISOLATION_HEADERS = false;
 // Files that will be cached on load.
 /** @type {string[]} */
-const CACHED_FILES = ["index.html","index.a4dc2fedec.js","index.offline.html","index.icon.png","index.apple-touch-icon.png","index.a4dc2fedec.audio.worklet.js","index.a4dc2fedec.audio.position.worklet.js"];
+const CACHED_FILES = ["index.html","index.d96b88e0b6.js","index.offline.html","index.icon.png","index.apple-touch-icon.png","index.d96b88e0b6.audio.worklet.js","index.d96b88e0b6.audio.position.worklet.js"];
 // Files that we might not want the user to preload, and will only be cached on first load.
 /** @type {string[]} */
-const CACHEABLE_FILES = ["index.a4dc2fedec.wasm","index.a4dc2fedec.pck"];
+const CACHEABLE_FILES = ["index.d96b88e0b6.wasm","index.d96b88e0b6.pck"];
 const FULL_CACHE = CACHED_FILES.concat(CACHEABLE_FILES);
 
 self.addEventListener('install', (event) => {
